@@ -3,7 +3,7 @@
   document.documentElement.classList.add('js');
 
   // Scroll reveal: fade cards and sections up as they enter view.
-  var revealEls = document.querySelectorAll('.project, .service-list li, .faq details, .about-grid, .skills-grid > div, .demo, .help-card, .process-steps li, .process-need > div, .trust-list li, .project-compact, .pillar-card, .hero-photo');
+  var revealEls = document.querySelectorAll('.project, .service-list li, .faq details, .about-grid, .skill-card, .demo, .help-card, .process-steps li, .process-need > div, .trust-list li, .project-compact, .pillar-card, .hero-photo');
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
